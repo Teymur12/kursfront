@@ -1,0 +1,6 @@
+@media (max-width: 1350px) {
+table{
+  z-index: 2;
+  overflow-y: auto;
+}
+}
